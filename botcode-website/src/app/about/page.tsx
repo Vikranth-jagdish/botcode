@@ -61,11 +61,6 @@ export default function AboutPage() {
                   <p>Medical algorithms to decipher disease will democratize AI at the point of healthcare delivery</p>
                 </div>
 
-                <div className="p-5 border-l-4 border-green-500 bg-green-50">
-                  <h3 className="text-xl font-bold mb-2">FirstClinic</h3>
-                  <p>The first point of medical care to enable patient safety and convenience with their own medical data that integrates with AXONS</p>
-                </div>
-
                 <div className="p-5 border-l-4 border-purple-500 bg-purple-50">
                   <h3 className="text-xl font-bold mb-2">QuestionAir</h3>
                   <p>Lessons practice for Schools and higher Ed, using ChatBots</p>

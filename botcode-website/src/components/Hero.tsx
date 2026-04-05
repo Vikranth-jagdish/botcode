@@ -6,7 +6,7 @@ export function Hero() {
     <div className="relative">
       {/* Hero background */}
       <div className="absolute inset-0 z-0 bg-blue-500 h-[600px]">
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900 to-blue-700 mix-blend-multiply"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-blue-900 to-blue-700 mix-blend-multiply" />
       </div>
 
       {/* Hero content */}
